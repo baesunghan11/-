@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 촬영된 이미지 데이터 (대용량, 코드 아님)
+flir_thermal_camera/captured/
+flir_thermal_camera/captured_images/
+rpi_thermal_camera/captured/
+rpi_thermal_camera/captured_images/
+
+# 대용량 바이너리
+*.npy
+*.tiff
+*.tif
+spinnaker_python-*.zip
+spinnaker_python-*/
+
+# 분석 결과 (로컬 데이터)
+thermal_img_processing_A70/results/
+*.html
+
+# Claude AI 설정
+.claude/
+.claudesignore
+
+# 기타
+.DS_Store
+Thumbs.db
+*.log
